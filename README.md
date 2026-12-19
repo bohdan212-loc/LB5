@@ -7,7 +7,7 @@
 ## 👤 Author
 
 * **Name:** *Bohdan Diachenko*
-* **Group:** *f1-126*
+* **Group:** *KN-126*
 * **Date:** *19.12.2026*
 
 ## 📝 Description
