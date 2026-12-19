@@ -1,15 +1,13 @@
 # My First Repository
 
-![NTU KhPI](https://shields.io) ![Python](https://shields.io)
-
 ## Quick references
 
-[Author](#author) | [Description](#-description) | [My favourite university subjects](#-my-favourite-university-subjects) | [Online VS Offline studying](#-online-vs-offline-studying) | [My favourite math formulas](#my-favourite-math-formulas) | [My coding skills](#my-coding-skills) | [The image I like](#the-image-i-like)
+[Author](#-author) | [Description](#-description) | [My favourite university subjects](#-my-favourite-university-subjects) | [Online VS Offline studying](#-online-vs-offline-studying) | [My favourite math formulas](#my-favourite-math-formulas) | [My coding skills](#my-coding-skills) | [The image I like](#the-image-i-like)
 
 ## 👤 Author
 
 * **Name:** *Bohdan Diachenko*
-* **Group:** *kn-126*
+* **Group:** *f1-126*
 * **Date:** *19.12.2026*
 
 ## 📝 Description
@@ -98,7 +96,6 @@ Use this [web-compiler](https://onlinegdb.com) to check the code out. In this ex
 
 ## The image I like
 
-Here is the image I personally like: it represents a scenic view that inspires me and helps me relax.
+Here is the image I personally like: it shows a loyal German Shepherd sitting on a peaceful forest trail, which always puts me in a good mood.
 
-![The image I like](images/German_Shepherd_portrait_Med._Res.___Basic.webp)
-
+![The image I like](German_Shepherd_portrait_Med._Res.___Basic.webp)
